@@ -1,0 +1,4 @@
+numpy
+torch>=2.4
+e3nn
+h5py
